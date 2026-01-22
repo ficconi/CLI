@@ -4,7 +4,7 @@
 #include <sstream>
 
 #include "Exceptions.h"
-
+//d
 Wc::Wc(std::string opt, std::string arg, Redirection* r, bool piped, bool firstInPipe, bool lastInPipe) :
 	Command(r, piped, firstInPipe, lastInPipe), CommandWithOpt(opt), CommandWithArg(arg) {}
 

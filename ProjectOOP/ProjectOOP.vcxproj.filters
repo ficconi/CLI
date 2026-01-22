@@ -30,9 +30,6 @@
     <ClInclude Include="..\..\Projekat_Konacno\Wc.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="..\..\Projekat_Konacno\Batch.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
     <ClInclude Include="..\..\Projekat_Konacno\Command.h">
       <Filter>Header Files</Filter>
     </ClInclude>
@@ -85,6 +82,9 @@
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="..\..\Projekat_Konacno\Time.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\Users\Korisnik\Desktop\Projekat_Konacno\Batch.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>

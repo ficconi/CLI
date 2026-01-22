@@ -123,7 +123,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClInclude Include="..\..\Projekat_Konacno\Batch.h" />
+    <ClInclude Include="..\..\..\..\Users\Korisnik\Desktop\Projekat_Konacno\Batch.h" />
     <ClInclude Include="..\..\Projekat_Konacno\Command.h" />
     <ClInclude Include="..\..\Projekat_Konacno\CommandFactory.h" />
     <ClInclude Include="..\..\Projekat_Konacno\Commands.h" />

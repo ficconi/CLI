@@ -1,2 +1,3 @@
 # CLI
-Simple command line interpreter - Object Oriented Programming 1 project 
+Command Line Interpreter
+Manual: [Manual.pdf] (Manual.pdf)

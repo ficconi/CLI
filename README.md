@@ -1,3 +1,3 @@
 # CLI
 Command Line Interpreter<br>
-Manual: [Manual.pdf] (Manual.pdf)
+Manual: [Manual.pdf](Manual.pdf)
